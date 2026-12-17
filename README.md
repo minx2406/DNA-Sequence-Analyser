@@ -71,10 +71,9 @@ python3 -m streamlit run app.py
   not clinical diagnosis.
 
 ## Data Source
+ NCBI RefSeq: [Human HBB Gene](https://www.ncbi.nlm.nih.gov/nuccore/NM_000518.5)
 
-NCBI RefSeq:
-https
-://www.ncbi.nlm.nih.gov/nuccore/NM_000518.5
+
 
 ## Development
 
@@ -84,3 +83,9 @@ bioinformatics learning project with AI-assisted coding.
 ## License
 
 MIT License
+
+## Live Application
+
+Try GeneScope online:
+
+[Launch GeneScope](https://genescope-minx.streamlit.app)
