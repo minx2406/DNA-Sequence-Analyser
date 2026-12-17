@@ -73,7 +73,8 @@ python3 -m streamlit run app.py
 ## Data Source
 
 NCBI RefSeq:
-https://www.ncbi.nlm.nih.gov/nuccore/NM_000518.5
+https
+://www.ncbi.nlm.nih.gov/nuccore/NM_000518.5
 
 ## Development
 
